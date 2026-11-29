@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chef at Home — Jo Ghar Mein Hai, Usi Se Banao</title>
+  <meta name="description" content="Chef at Home is a smart ingredient-based cooking assistant for Pakistani kitchens. Tell it what you have, and it tells you what to cook.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation - Apple style: thin, blurred, sticky -->
+  <header class="nav">
+    <nav class="nav-inner">
+      <a href="#top" class="logo">Chef at Home</a>
+      <div class="nav-links">
+        <a href="#walkthrough">How to Use</a>
+        <a href="#tryit">Try It</a>
+        <a href="#problem">Problem</a>
+        <a href="#how">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Team</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="section hero fade-section">
+      <p class="eyebrow">Smart Ingredient-Based Cooking Assistant</p>
+      <h1>Chef at Home</h1>
+      <p class="hero-tagline">Jo Ghar Mein Hai,<br>Usi Se Banao.</p>
+      <p class="hero-sub">Your Kitchen. Your Ingredients. Your Chef.<br>
+      Tell the app what is already in your kitchen — it gives you a complete recipe you can cook right now. No extra grocery trip.</p>
+      <a href="#walkthrough" class="btn">See how it works</a>
+      <div class="hero-card">
+        <p class="hero-card-label">You have</p>
+        <p class="hero-ingredients">Chicken &nbsp;•&nbsp; Aloo &nbsp;•&nbsp; Piyaz &nbsp;•&nbsp; Dahi &nbsp;•&nbsp; Haldi &nbsp;•&nbsp; Zeera</p>
+        <p class="hero-card-label">You can make</p>
+        <p class="hero-dish">Dahi Chicken Aloo Karahi</p>
+        <p class="hero-meta">30 minutes &nbsp;•&nbsp; 5 servings &nbsp;•&nbsp; 2–3 min video</p>
+      </div>
+      <img class="photo" src="images/hero-karahi.jpg" alt="Chicken karahi cooking in a black wok, with ginger, coriander and green chillies on top">
+    </section>
+
+    <!-- WALKTHROUGH: HOW TO USE THE PLATFORM -->
+    <section id="walkthrough" class="section fade-section">
+      <p class="eyebrow">Walkthrough</p>
+      <h2>How to use<br>Chef at Home.</h2>
+      <p class="section-sub">Four simple steps — from “what is in my kitchen?” to dinner on the table.</p>
+
+      <div class="walk-grid">
+        <div class="walk-card">
+          <div class="phone">
+            <p class="phone-title">My Kitchen</p>
+            <span class="mini-chip on">Chicken ✓</span>
+            <span class="mini-chip on">Aloo ✓</span>
+            <span class="mini-chip on">Dahi ✓</span>
+            <span class="mini-chip">Piyaz</span>
+            <span class="mini-chip">Tamatar</span>
+            <span class="mini-chip">Haldi</span>
+          </div>
+          <p class="step-number">Step 1</p>
+          <h3>Pick your ingredients</h3>
+          <p>Tap what is already in your kitchen — vegetables, meat, daal and spices. Or just speak in English or Urdu.</p>
+        </div>
+
+        <div class="walk-card">
+          <div class="phone">
+            <p class="phone-title">Recipes For You</p>
+            <div class="mini-row"><strong>Dahi Chicken Aloo Karahi</strong><br>30 min • 5 servings</div>
+            <div class="mini-row"><strong>Chicken Aloo Salan</strong><br>35 min • 4 servings</div>
+            <div class="mini-row"><strong>Dahi Aloo Raita Curry</strong><br>20 min • 3 servings</div>
+          </div>
+          <p class="step-number">Step 2</p>
+          <h3>See your recipes</h3>
+          <p>Chef at Home shows dishes you can make with only those ingredients. Nothing extra to buy, nothing wasted.</p>
+        </div>
+
+        <div class="walk-card">
+          <div class="phone">
+            <p class="phone-title">Dahi Chicken Aloo Karahi</p>
+            <div class="mini-row">30 minutes • 5 servings</div>
+            <div class="mini-line"></div>
+            <div class="mini-line"></div>
+            <div class="mini-line short"></div>
+            <div class="mini-row">Steps in English and Roman Urdu</div>
+          </div>
+          <p class="step-number">Step 3</p>
+          <h3>Open your recipe</h3>
+          <p>Exact quantities, cooking time and calories — with clear steps written in English and Roman Urdu.</p>
+        </div>
+
+        <div class="walk-card">
+          <div class="phone">
+            <div class="phone-video"><span class="play-tri"></span></div>
+            <p class="phone-title">Cook Along Video</p>
+            <div class="mini-row">2–3 minute HD video for this dish</div>
+          </div>
+          <p class="step-number">Step 4</p>
+          <h3>Watch and cook</h3>
+          <p>Tap the video and cook along with the chef, step by step, until your dish is ready to serve.</p>
+        </div>
+      </div>
+
+      <p class="walk-next">Now try it yourself — the demo is right below. ↓</p>
+    </section>
+
+    <!-- TRY IT YOURSELF: INTERACTIVE DEMO -->
+    <section id="tryit" class="section section-light fade-section">
+      <p class="eyebrow">Try It Yourself</p>
+      <h2>Pick ingredients.<br>Get a recipe.</h2>
+      <p class="section-sub">A small demo of the platform, on this page. Tap a few ingredients and a recipe that uses them pops up — with a video that shows you how to make it.</p>
+
+      <div class="picker">
+        <div class="pick-groups">
+          <div class="pick-group">
+            <h4>Vegetables</h4>
+            <label class="pick"><input type="checkbox" id="in-aloo"><span>Aloo (Potato)</span></label>
+            <label class="pick"><input type="checkbox" id="in-piyaz"><span>Piyaz (Onion)</span></label>
+            <label class="pick"><input type="checkbox" id="in-tamatar"><span>Tamatar (Tomato)</span></label>
+            <label class="pick"><input type="checkbox" id="in-palak"><span>Palak (Spinach)</span></label>
+          </div>
+          <div class="pick-group">
+            <h4>Meat, Eggs &amp; Dairy</h4>
+            <label class="pick"><input type="checkbox" id="in-chicken"><span>Chicken</span></label>
+            <label class="pick"><input type="checkbox" id="in-anda"><span>Anday (Eggs)</span></label>
+            <label class="pick"><input type="checkbox" id="in-dahi"><span>Dahi (Yogurt)</span></label>
+          </div>
+          <div class="pick-group">
+            <h4>Lentils &amp; Grains</h4>
+            <label class="pick"><input type="checkbox" id="in-moong"><span>Daal Moong</span></label>
+            <label class="pick"><input type="checkbox" id="in-chawal"><span>Chawal (Rice)</span></label>
+          </div>
+          <div class="pick-group">
+            <h4>Spices</h4>
+            <label class="pick"><input type="checkbox" id="in-haldi"><span>Haldi (Turmeric)</span></label>
+            <label class="pick"><input type="checkbox" id="in-zeera"><span>Zeera (Cumin)</span></label>
+            <label class="pick"><input type="checkbox" id="in-lalmirch"><span>Lal Mirch (Red Chilli)</span></label>
+          </div>
+        </div>
+
+        <p class="pick-hint">Tap at least 3 ingredients to begin. Try <strong>Chicken + Aloo + Dahi</strong>, or <strong>Anday + Piyaz + Tamatar</strong>, or <strong>Daal Moong + Palak</strong>.</p>
+        <p class="pick-nomatch">No demo recipe for that mix yet. In the full platform, Chef at Home would show the closest recipe — or a Missing Ingredient tip for the one thing to add.</p>
+
+        <article class="recipe-card recipe-karahi">
+          <p class="demo-label">Your recipe</p>
+          <h3>Dahi Chicken Aloo Karahi</h3>
+          <p class="recipe-meta">30 minutes &nbsp;•&nbsp; 5 servings &nbsp;•&nbsp; Medium spice</p>
+          <p><strong>Uses your:</strong> Chicken, Aloo, Dahi — plus basic kitchen spices.</p>
+          <ol class="recipe-steps">
+            <li>Heat oil in a karahi, fry the chicken until it changes colour.</li>
+            <li>Add ginger, garlic, haldi, zeera and lal mirch. Fry 2 minutes.</li>
+            <li>Add aloo and a little water. Cover and cook until soft.</li>
+            <li>Stir in dahi, cook on high flame until the oil separates. Garnish and serve.</li>
+          </ol>
+          <p class="demo-label">Watch how to make it</p>
+          <video class="video" controls preload="metadata" poster="images/hero-karahi.jpg">
+            <source src="videos/tutorial-karahi.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="demo-note">A short tutorial video made for this dish. In the full platform, every recipe comes with its own video like this one.</p>
+        </article>
+
+        <article class="recipe-card recipe-ghotala">
+          <p class="demo-label">Your recipe</p>
+          <h3>Masala Anda Piyaz Ghotala</h3>
+          <p class="recipe-meta">12 minutes &nbsp;•&nbsp; 1–2 servings &nbsp;•&nbsp; 310 kcal &nbsp;•&nbsp; Under PKR 250</p>
+          <p><strong>Uses your:</strong> Anday (Eggs), Piyaz, Tamatar — a hostel and bachelor favourite.</p>
+          <ol class="recipe-steps">
+            <li>Fry piyaz in oil until soft and golden.</li>
+            <li>Add tamatar, haldi and lal mirch. Cook into a masala.</li>
+            <li>Beat the anday, pour them in, and stir on low flame.</li>
+            <li>Scramble softly for 2 minutes. Serve hot with bread or paratha.</li>
+          </ol>
+          <p class="demo-note">In the full platform, a tutorial video for this dish appears here too — one video for every recipe.</p>
+        </article>
+
+        <article class="recipe-card recipe-daal">
+          <p class="demo-label">Your recipe</p>
+          <h3>Tarka Palak Moong Daal</h3>
+          <p class="recipe-meta">25 minutes &nbsp;•&nbsp; 4 servings &nbsp;•&nbsp; Healthy &nbsp;•&nbsp; Budget Mode</p>
+          <p><strong>Uses your:</strong> Daal Moong, Palak — light, healthy and easy on the budget.</p>
+          <ol class="recipe-steps">
+            <li>Wash the daal and boil it with haldi and salt until soft.</li>
+            <li>Add chopped palak and simmer 5 minutes.</li>
+            <li>Make a tarka: heat oil, fry zeera and garlic until golden.</li>
+            <li>Pour the tarka over the daal. Serve with chawal or roti.</li>
+          </ol>
+          <p class="demo-note">In the full platform, a tutorial video for this dish appears here too — one video for every recipe.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section id="problem" class="section fade-section">
+      <p class="eyebrow">The Problem</p>
+      <h2>Aaj kya pakayein?</h2>
+      <p class="section-sub">Every day, almost every Pakistani home asks the same question — and wastes 30 to 45 minutes deciding.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Decision Fatigue</h3>
+          <p>Families debate what to cook for lunch and dinner, and the answer is usually “jo marzi bana lo.”</p>
+        </div>
+        <div class="card">
+          <h3>Missing Ingredients</h3>
+          <p>A recipe on YouTube looks perfect — until you realise 4 or 5 ingredients are not at home.</p>
+        </div>
+        <div class="card">
+          <h3>Food Waste</h3>
+          <p>Leftover vegetables, half-used dahi, and old spices spoil in the fridge because no one knows how to use them.</p>
+        </div>
+        <div class="card">
+          <h3>Same Dishes, Every Week</h3>
+          <p>Most homes repeat the same 5–6 dishes, even when the kitchen is full of ingredients for something new.</p>
+        </div>
+      </div>
+
+      <p class="insight">People do not lack recipes. They lack filtering.<br>Chef at Home starts from what is <em>in your kitchen</em> — not the other way around.</p>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section section-dark fade-section">
+      <p class="eyebrow light">How It Works</p>
+      <h2>From fridge to recipe.<br>In seconds.</h2>
+
+      <div class="steps">
+        <div class="step">
+          <p class="step-number">1</p>
+          <h3>Select Your Ingredients</h3>
+          <p>Tap icons for vegetables, meat, daal, and spices — or just speak in English or Urdu: “Mere paas aloo, piyaz aur anday hain.”</p>
+        </div>
+        <div class="step">
+          <p class="step-number">2</p>
+          <h3>Get Matched Recipes</h3>
+          <p>The app searches 1,000+ verified recipes and shows the top dishes you can make with zero extra items.</p>
+        </div>
+        <div class="step">
+          <p class="step-number">3</p>
+          <h3>Cook With Video</h3>
+          <p>Exact quantities, time, calories, steps in English and Roman Urdu, and a crisp 2–3 minute HD video by our chef.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section fade-section">
+      <p class="eyebrow">Features</p>
+      <h2>Built for Pakistani kitchens.</h2>
+      <p class="section-sub">Not a Western recipe app translated. Designed for desi masalay, local budgets, and real homes.</p>
+
+      <img class="photo" src="images/ingredients-spices.jpg" alt="Pakistani spices on a dark table — turmeric, red chilli, coriander, cumin and cardamom">
+      <div class="photo-space"></div>
+
+      <div class="grid">
+        <div class="card card-large">
+          <h3>🌶️ Spice-Based Search</h3>
+          <p>Our signature feature. Search by the spices in your masala dabba — haldi, zeera, dhania, garam masala — and get dishes like Karahi, Korma, or Achari from the same chicken.</p>
+        </div>
+        <div class="card">
+          <h3>Missing Ingredient Mode</h3>
+          <p>Missing one item? The app suggests a substitute you already have, like lemon juice instead of tomatoes.</p>
+        </div>
+        <div class="card">
+          <h3>Budget Mode</h3>
+          <p>Filter recipes under PKR 300, 500, or 1,000. Perfect for students and families watching the budget.</p>
+        </div>
+        <div class="card">
+          <h3>Health &amp; Diet Mode</h3>
+          <p>Low-oil, diabetes-friendly, high-protein, and weight-loss recipes with calorie counts.</p>
+        </div>
+        <div class="card">
+          <h3>Voice in English or Urdu</h3>
+          <p>Text in English or Roman Urdu, and voice input in English or Urdu — so mothers and elders can use it without typing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO IT'S FOR -->
+    <section class="section section-light fade-section">
+      <p class="eyebrow">Who It Is For</p>
+      <h2>For every home cook.</h2>
+
+      <img class="photo photo-small" src="images/home-cooking.jpg" alt="A woman in a kurta smiling while cooking at home in her kitchen">
+      <div class="photo-space"></div>
+
+      <div class="grid grid-3">
+        <div class="card white">
+          <h3>Homemakers</h3>
+          <p><strong>Ages 25–50</strong></p>
+          <p>End daily menu stress, waste less food, and bring variety to family dinners.</p>
+        </div>
+        <div class="card white">
+          <h3>Students &amp; Bachelors</h3>
+          <p><strong>Ages 18–28</strong></p>
+          <p>Quick 15-minute recipes on a tight budget, with only a few ingredients and one pan.</p>
+        </div>
+        <div class="card white">
+          <h3>Working Professionals</h3>
+          <p><strong>Ages 24–40</strong></p>
+          <p>Learn authentic desi dishes fast after work, with short videos and clear steps.</p>
+        </div>
+      </div>
+
+      <div class="example">
+        <p class="example-title">A real example</p>
+        <p>A hostel student has 3 eggs, 2 onions, 1 tomato, and basic spices.</p>
+        <p class="example-result">→ Masala Anda Piyaz Ghotala — 12 minutes, 310 kcal, under PKR 250.</p>
+      </div>
+    </section>
+
+    <!-- VISION & PRICING -->
+    <section id="pricing" class="section fade-section">
+      <p class="eyebrow">Vision &amp; Pricing</p>
+      <h2>Free to use.<br>Simple to upgrade.</h2>
+      <p class="section-sub">Our vision is to become Pakistan’s No. 1 digital kitchen companion — in every household, every day.</p>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Free</h3>
+          <p class="price">PKR 0</p>
+          <p>Ingredient-to-recipe matching, basic recipes, and video tutorials. Free forever, to help every home.</p>
+        </div>
+        <div class="card card-highlight">
+          <h3>Premium</h3>
+          <p class="price">PKR 299 <span>/ month</span></p>
+          <p>Ad-free, unlimited recipes, Diet &amp; Budget plans, meal planner, and family favourites.</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <p class="stat-number">1,000+</p>
+          <p class="stat-label">Verified recipes at launch</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number">PKR 11.5 Lakh</p>
+          <p class="stat-label">Startup investment</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number">Month 11</p>
+          <p class="stat-label">Projected break-even</p>
+        </div>
+        <div class="stat">
+          <p class="stat-number">200,000</p>
+          <p class="stat-label">Year 1 target users</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM / CLOSING -->
+    <section id="team" class="section section-dark fade-section">
+      <p class="eyebrow light">Our Team</p>
+      <h2>Made by students,<br>for every home.</h2>
+      <p class="section-sub light-sub">A business proposal by students of Air University, Aerospace and Aviation Campus Kamra — Department of Business Administration.</p>
+
+      <div class="team">
+        <p>Yumna Niaz</p>
+        <p>Muneeza Fazal</p>
+        <p>Amna Shakeel</p>
+        <p>Palwasha Rehman</p>
+      </div>
+
+      <p class="motto">“Har ghar mein ek Chef hai — bas usko sahi recipe chahiye.<br>Chef at Home woh recipe dega.”</p>
+      <p class="motto-sub">There is a chef in every home. They just need the right recipe.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer fade-section">
+    <p><strong>Chef at Home</strong> — Smart Ingredient-Based Cooking Assistant</p>
+    <p>Air University, Aerospace and Aviation Campus Kamra • November 2026</p>
+    <p class="footer-small">This website was created for a university class project based on the Chef at Home business proposal.</p>
+  </footer>
+
+</body>
+</html>
